@@ -1,1 +1,4 @@
-Welcome to the product wiki!
+Two types of filtering
+
+* Adult <-> Family-Safe
+* Illegal <-> Legal
